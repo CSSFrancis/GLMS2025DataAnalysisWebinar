@@ -7,9 +7,9 @@ Training material used during the 2025-2026 HyperSpy Data Analysis Series.
 Prior to arriving at the short course, please do the following:
 
 1. Install HyperSpy (see the [software installation](#software-installation) section)
-1. Download the example notebooks by clicking the button below and extract the Zip file to a folder on your system
+2. Download the example notebooks by clicking the button below and extract the Zip file to a folder on your system
 
-> [![Download Course Files](https://img.shields.io/badge/Download_Course_Files-347d39?style=for-the-badge&logoColor=white&logo=data:image/svg%2bxml;base64,PHN2ZyB2ZXJzaW9uPSIxIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTExLjIgMGEuOC44IDAgMCAwLS44Ljh2MTEuNEw3LjI2IDkuNDRhLjgwMy44MDMgMCAwIDAtMS4xMy4wNzRsLTEuMDUgMS4yYS44LjggMCAwIDAgLjA3MyAxLjEzbDYuMzMgNS41NGEuNzk1Ljc5NSAwIDAgMCAxLjA1IDBsNi4zMi01LjU0YS44LjggMCAwIDAgLjA3NC0xLjEzbC0xLjA1LTEuMmEuODA0LjgwNCAwIDAgMC0xLjEzLS4wNzRsLTMuMTQgMi43NlYuOGEuOC44IDAgMCAwLS44LS44em0tOCAyMC44YS44LjggMCAwIDAtLjguOHYxLjZhLjguOCAwIDAgMCAuOC44aDE3LjZhLjguOCAwIDAgMCAuOC0uOHYtMS42YS44LjggMCAwIDAtLjgtLjh6IiBmaWxsPSIiIHN0eWxlPSJmaWxsOiNmZmZmZmY7ZmlsbC1vcGFjaXR5OjEiIC8+PC9zdmc+)](https://github.com/hyperspy/MM2025_HyperSpy_Workshop/archive/refs/heads/main.zip)
+> [![Download Course Files](https://img.shields.io/badge/Download_Course_Files-347d39?style=for-the-badge&logoColor=white&logo=data:image/svg%2bxml;base64,PHN2ZyB2ZXJzaW9uPSIxIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTExLjIgMGEuOC44IDAgMCAwLS44Ljh2MTEuNEw3LjI2IDkuNDRhLjgwMy44MDMgMCAwIDAtMS4xMy4wNzRsLTEuMDUgMS4yYS44LjggMCAwIDAgLjA3MyAxLjEzbDYuMzMgNS41NGEuNzk1Ljc5NSAwIDAgMCAxLjA1IDBsNi4zMi01LjU0YS44LjggMCAwIDAgLjA3NC0xLjEzbC0xLjA1LTEuMmEuODA0LjgwNCAwIDAgMC0xLjEzLS4wNzRsLTMuMTQgMi43NlYuOGEuOC44IDAgMCAwLS44LS44em0tOCAyMC44YS44LjggMCAwIDAtLjguOHYxLjZhLjguOCAwIDAgMCAuOC44aDE3LjZhLjguOCAwIDAgMCAuOC0uOHYtMS42YS44LjggMCAwIDAtLjgtLjh6IiBmaWxsPSIiIHN0eWxlPSJmaWxsOiNmZmZmZmY7ZmlsbC1vcGFjaXR5OjEiIC8+PC9zdmc+)](https://github.com/CSSFrancis/GLMS2025DataAnalysisWebinar/archive/refs/heads/main.zip)
 
 ### Getting started
 
@@ -36,7 +36,7 @@ While we recommend downloading this repository and running the code locally (sin
 HyperSpy on your own data), you can use the following link to interactively run these tutorial files
 in your web browser during the course.
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/hyperspy/MM2025_HyperSpy_Workshop/HEAD)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/CSSFrancis/GLMS2025DataAnalysisWebinar/HEAD)
 
 Otherwise, follow the instructions in the previous section to get started.
 
@@ -70,12 +70,12 @@ If you prefer to customize your installation, we suggest installing a conda dist
 
 ```bash
 conda install nb_conda_kernels jupyterlab start_jupyter_cm ipympl -c conda-forge
-conda create -n hyperspy_MM2025 python=3.11 hyperspy pyxem ipympl exspy lumispy ipykernel -c conda-forge
+conda create -n hyperspy_GLMS2025 python=3.11 hyperspy pyxem ipympl exspy lumispy ipykernel -c conda-forge
 ```
 
-To use HyperSpy in JupyterLab, start Jupyter Lab and choose the `Python [conda env:hyperspy_MM2025]` kernel. Alternatively, start JupyterLab from the `hyperspy_MM2025` environment as follows:
+To use HyperSpy in JupyterLab, start Jupyter Lab and choose the `Python [conda env:hyperspy_GLMS2025]` kernel. Alternatively, start JupyterLab from the `hyperspy_GLMS2025` environment as follows:
 
 ```bash
-conda activate hyperspy_MM2025
+conda activate hyperspy_GLMS2025
 jupyter lab
 ```
