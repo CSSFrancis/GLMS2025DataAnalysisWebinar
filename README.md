@@ -46,6 +46,11 @@ Otherwise, follow the instructions in the previous section to get started.
   - Short introduction to HyperSpy, history and people (15 min)
   - Exploring Data Structures in HyperSpy Basics of Class, metadata (15 min)
   - Loading and visualizing data (30 min)
+ 
+- **Day 2: Curve Fitting EELS and EDS in HyperSpy  (1:30) 1/29/2025**
+  - Curve Fitting in Hyperspy (30 min)
+  - EDS (30 min)
+  - EELS Fitting(30 min)
 
 The numbered activities correspond to the tutorials in the folders of this repository.
 
